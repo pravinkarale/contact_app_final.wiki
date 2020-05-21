@@ -30,10 +30,10 @@
   
   - Api Testing :- Trying to save record with valid & invalid data.
 
-  To test model validation, run below command
+  To test model validation, run command
   **rspec spec/models**
 
-  To test API, run below command
+  To test API, run command
   **rspec spec/controllers** 
 
 **Below are the curl command to test Api**
