@@ -31,7 +31,7 @@
   - Api Testing :- Trying to save record with valid & invalid data.
 
 
-*** Below are the curl command to test Api**
+**Below are the curl command to test Api**
 
 **Curl Request for English translation**
 
