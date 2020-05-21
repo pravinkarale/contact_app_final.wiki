@@ -20,7 +20,7 @@
 * to start delayed job service run below command 
   
   rake jobs:work
-* First Name, Lat Name, Email, Message are the compulsory fields in 'send message' form.
+* First Name, Last Name, Email, Message are the compulsory fields in 'send message' form.
 
 * Added Rspec for model and api controller testing
    
@@ -30,6 +30,11 @@
   
   - Api Testing :- Trying to save record with valid & invalid data.
 
+  To test model validation, run below command
+  **rspec spec/models**
+
+  To test API, run below command
+  **rspec spec/controllers** 
 
 **Below are the curl command to test Api**
 
